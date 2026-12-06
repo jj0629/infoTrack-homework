@@ -1,0 +1,5 @@
+# Normalize line endings in the repo to LF; scripts stay LF on every OS.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
