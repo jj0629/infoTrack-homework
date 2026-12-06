@@ -97,7 +97,7 @@ Decided:
    - Final top 5: **check `/works/{id}.json`, used only to fill gaps** (missing year/cover/subtitle), cached.
    - Multi-author works in top 5: `/works/{id}/editions.json?limit=5` for contributor roles.
    - Open Library fails → **503**.
-4. **Core**: normalize, de-dup, resolve primary vs contributor, assign tier, order, top 5, build match facts.
+4. **Core**: normalize, merge duplicate records (same title key, fewer editions, every author also on the other work), resolve primary vs contributor, assign tier, order, top 5, build match facts.
 5. **Gemini EXPLAIN** (one batched call; also re-ranks within tier if `rerank=true`). Output validated per item; failures → Core template explanations for those items.
 6. **Api**: return results + `ai_assisted`.
 
@@ -128,7 +128,7 @@ Decided:
 | 4 | Author-only: top works by edition count |
 | 5 | Weak: keyword-only hits, or title match with conflicting author |
 
-Within-tier order: literal before inferred → query year matches `first_publish_year` → edition count desc → collections/box sets last.
+Within-tier order (sort-key priority): literal before inferred → query year matches `first_publish_year` → collections/adaptations/study guides last → edition count desc. (Variants sort before edition count so a many-edition box set can't outrank a single novel.)
 
 ### Optional AI re-ranking (agreed: user toggle)
 - `GET /api/books/search?q=…&rerank=true`, **default false**.
