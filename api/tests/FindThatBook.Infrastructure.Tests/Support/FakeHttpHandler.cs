@@ -13,14 +13,19 @@ public sealed class FakeHttpHandler(Func<HttpRequestMessage, CancellationToken, 
 
     public List<HttpRequestMessage> Requests { get; } = [];
 
-    protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+    /// <summary>Request bodies, captured as sent (callers dispose requests afterwards).</summary>
+    public List<string?> Bodies { get; } = [];
+
+    protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
     {
+        var body = request.Content is null ? null : await request.Content.ReadAsStringAsync(cancellationToken);
         lock (Requests)
         {
             Requests.Add(request);
+            Bodies.Add(body);
         }
 
-        return respond(request, cancellationToken);
+        return await respond(request, cancellationToken);
     }
 
     public static HttpResponseMessage Json(string json, HttpStatusCode status = HttpStatusCode.OK) =>

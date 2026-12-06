@@ -148,7 +148,13 @@ Within-tier order (sort-key priority): literal before inferred → query year ma
 - UI toggle with a description and a warning (less predictable/repeatable ordering; uses AI quota).
 
 ### Gemini
-- Model configurable via `Gemini:Model`; lean to the current **Flash-Lite** — confirm free-tier availability in Justin's AI Studio. Thinking minimal, temperature 0, `responseSchema` JSON.
+- Model configurable via `Gemini:Model`; default **`gemini-3.5-flash-lite`** (Google's recommendation for new projects; thinking defaults to minimal) — confirm free-tier availability in Phase 9. `thinkingConfig.thinkingLevel = MINIMAL`, temperature 0 (ignored by 3.6 Flash and newer).
+- **API changes found in Phase 3b** (checked against current docs): structured output uses `generationConfig.responseFormat.text { mimeType: "application/json", schema }` — `responseSchema` is deprecated; Gemini 3 thinking uses `thinkingLevel` (MINIMAL/LOW/MEDIUM/HIGH); usage reports `thoughtsTokenCount`.
+- **Live-verified** (Justin's key, `gemini-3.5-flash-lite`): `responseFormat.text.mimeType` must be the enum name **`APPLICATION_JSON`** — the guide's example string `"application/json"` is rejected with a 400. Error responses now include Google's own message (never the key), which is how this was found.
+- **No retry on 429** (wastes quota; fallback is instant); one retry on network errors, timeouts and 5xx.
+- **No-expansion enforced in Core** (`HypothesisGuard`), not just the prompt: a literal hypothesis containing words the user didn't type (beyond one-letter typo fixes), or a year they didn't type, is dropped. Max 3 hypotheses, max 1 inferred, and the inferred one always keeps its slot.
+- Every explanation is checked (one line, ≤ 40 words / 300 chars, no markdown or links, known id, once); failures fall back to the template per candidate.
+- Live tests (`LiveGeminiTests`) run only when `GEMINI_API_KEY` is set in the environment.
 - **Plain typed HttpClient** (no SDK); key in `x-goog-api-key` header.
 - EXTRACT prompt: ≤3 hypotheses `{title, author, year, keywords[], kind}`; literal/inferred rules above.
 - EXPLAIN prompt: input = Core facts per candidate with ids; one sentence ≤ 30 words each, only given facts, state match reason, primary author, contributors with roles; validate ids, non-empty, length.
