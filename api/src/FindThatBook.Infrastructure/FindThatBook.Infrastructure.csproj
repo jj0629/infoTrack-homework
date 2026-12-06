@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Talks to the outside world: Open Library and Gemini. -->
+  <ItemGroup>
+    <ProjectReference Include="..\FindThatBook.Core\FindThatBook.Core.csproj" />
+  </ItemGroup>
+</Project>
