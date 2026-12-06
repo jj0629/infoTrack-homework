@@ -78,5 +78,17 @@
   "search_q-twilight-meyer": {
     "url": "https://openlibrary.org/search.json?q=twilight+meyer&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
     "recorded_utc": "2026-12-06T22:08:12Z"
+  },
+  "work_OL27482W": {
+    "url": "https://openlibrary.org/works/OL27482W.json",
+    "recorded_utc": "2026-12-06T22:38:44Z"
+  },
+  "work_OL219602W": {
+    "url": "https://openlibrary.org/works/OL219602W.json",
+    "recorded_utc": "2026-12-06T22:38:45Z"
+  },
+  "editions_OL14926865W": {
+    "url": "https://openlibrary.org/works/OL14926865W/editions.json?limit=5",
+    "recorded_utc": "2026-12-06T22:38:47Z"
   }
 }

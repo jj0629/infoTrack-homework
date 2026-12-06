@@ -1,0 +1,349 @@
+{
+  "links": {
+    "self": "/works/OL14926865W/editions.json?limit=5",
+    "work": "/works/OL14926865W",
+    "next": "/works/OL14926865W/editions.json?limit=5&offset=5"
+  },
+  "size": 8,
+  "entries": [
+    {
+      "publishers": [
+        "Oxford University Press España, S.A."
+      ],
+      "physical_format": "paperback",
+      "lc_classifications": [
+        ""
+      ],
+      "source_records": [
+        "amazon:0194793273",
+        "bwb:9780194793278"
+      ],
+      "title": "Oxford Bookworms 4. A Tale of Two Cities CD Pack",
+      "notes": {
+        "type": "/type/text",
+        "value": "Source title: Oxford Bookworms 4. A Tale of Two Cities CD Pack (Spanish Edition)"
+      },
+      "covers": [
+        10164953
+      ],
+      "isbn_13": [
+        "9780194793278"
+      ],
+      "isbn_10": [
+        "0194793273"
+      ],
+      "publish_date": "Nov 29, 2007",
+      "key": "/books/OL28233473M",
+      "authors": [
+        {
+          "key": "/authors/OL2662757A"
+        },
+        {
+          "key": "/authors/OL24638A"
+        }
+      ],
+      "works": [
+        {
+          "key": "/works/OL14926865W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "latest_revision": 5,
+      "revision": 5,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2020-06-11T00:35:17.131142"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2023-02-12T21:41:09.759595"
+      }
+    },
+    {
+      "description": {
+        "type": "/type/text",
+        "value": "Ben shu shi gen ju yuan zhu gai xie er cheng de ying han dui zhao du wu, kuo he yu zhong deng ying yu cheng du zhe."
+      },
+      "notes": {
+        "type": "/type/text",
+        "value": "Parallel text in simplified Chinese script and English."
+      },
+      "title": "Shuang cheng ji",
+      "subtitle": "A tale of two cities",
+      "authors": [
+        {
+          "key": "/authors/OL2662757A"
+        }
+      ],
+      "publish_date": "1997",
+      "other_titles": [
+        "Tale of two cities"
+      ],
+      "publishers": [
+        "Wai yu jiao xue yu yan jiu chu ban she",
+        "Niujin da xue chu ban she"
+      ],
+      "series": [
+        "Shu chong, Niujin Ying Han dui zhao du wu"
+      ],
+      "covers": [
+        13306323
+      ],
+      "full_title": "Shuang cheng ji A tale of two cities",
+      "publish_places": [
+        "Beijing Shi"
+      ],
+      "contributions": [
+        "Matysiak, Janek",
+        "Yang, Xueyi",
+        "Dickens, Charles, 1812-1870"
+      ],
+      "languages": [
+        {
+          "key": "/languages/chi"
+        }
+      ],
+      "pagination": "136 pages",
+      "source_records": [
+        "ia:shuangchengjital0000mowa"
+      ],
+      "edition_name": "Di 1 ban",
+      "subjects": [
+        "Study and teaching",
+        "Chinese speakers",
+        "English language",
+        "Readers"
+      ],
+      "publish_country": "cc",
+      "by_statement": "Charles Dickens ; Ralph Mowat gai xie ; Yang Xueyi yi ; Janek Matysiak cha tu",
+      "type": {
+        "key": "/type/edition"
+      },
+      "ocaid": "shuangchengjital0000mowa",
+      "isbn_10": [
+        "7560011578"
+      ],
+      "isbn_13": [
+        "9787560011578"
+      ],
+      "oclc_numbers": [
+        "225276911"
+      ],
+      "dewey_decimal_class": [
+        "428.64951"
+      ],
+      "key": "/books/OL28010333M",
+      "number_of_pages": 136,
+      "works": [
+        {
+          "key": "/works/OL14926865W"
+        }
+      ],
+      "latest_revision": 6,
+      "revision": 6,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2020-05-07T04:44:14.888945"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2023-04-19T10:50:24.189953"
+      }
+    },
+    {
+      "notes": {
+        "type": "/type/text",
+        "value": "Lernmaterialien"
+      },
+      "identifiers": {
+        "goodreads": [
+          "1432084"
+        ]
+      },
+      "title": "A Tale of Two Cities. Mit Materialien.",
+      "authors": [
+        {
+          "key": "/authors/OL24638A"
+        },
+        {
+          "key": "/authors/OL2662757A"
+        }
+      ],
+      "publish_date": "January 1, 2000",
+      "publishers": [
+        "Cornelsen & Oxford University Press"
+      ],
+      "weight": "3.8 ounces",
+      "covers": [
+        2207265
+      ],
+      "physical_format": "Paperback",
+      "languages": [
+        {
+          "key": "/languages/ger"
+        }
+      ],
+      "isbn_13": [
+        "9783464123607"
+      ],
+      "isbn_10": [
+        "346412360X"
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "physical_dimensions": "7.9 x 5.1 x 0.4 inches",
+      "source_records": [
+        "amazon:346412360X"
+      ],
+      "key": "/books/OL9633929M",
+      "number_of_pages": 88,
+      "works": [
+        {
+          "key": "/works/OL14926865W"
+        }
+      ],
+      "latest_revision": 12,
+      "revision": 12,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2008-04-30T09:38:13.731961"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2025-12-02T22:35:56.946542"
+      }
+    },
+    {
+      "publishers": [
+        "Oxford University Press"
+      ],
+      "identifiers": {
+        "alibris_id": [
+          "9780194230476"
+        ],
+        "google": [
+          "irx0uQAACAAJ"
+        ],
+        "amazon": [
+          "0194230473"
+        ],
+        "goodreads": [
+          "62198"
+        ],
+        "librarything": [
+          "17728"
+        ]
+      },
+      "subtitle": "Stage 4  (1400 Headwords)",
+      "description": "The French Revolution brings terror and death to many people. But even in these troubled times people can still love and be kind. They can be generous and true-hearted...and brave.\r\n(back cover)",
+      "series": [
+        "Oxford Bookworms Library Classics"
+      ],
+      "covers": [
+        13315510
+      ],
+      "physical_format": "Paperback",
+      "key": "/books/OL7385069M",
+      "publish_places": [
+        "Oxford, England"
+      ],
+      "contributions": [
+        "Jennifer Basset (Series Editor)"
+      ],
+      "pagination": "85p.",
+      "source_records": [
+        "bwb:9780194230476",
+        "ia:taleoftwocities0000mowa",
+        "promise:bwb_daily_pallets_2020-12-07",
+        "promise:bwb_daily_pallets_2020-12-14",
+        "amazon:0194230473",
+        "idb:9780194230476"
+      ],
+      "title": "A Tale of Two Cities",
+      "number_of_pages": 85,
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "publish_date": "2003",
+      "copyright_date": "2000",
+      "works": [
+        {
+          "key": "/works/OL14926865W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "local_id": [
+        "urn:bwbsku:KP-050-378",
+        "urn:bwbsku:KI-663-534"
+      ],
+      "ocaid": "taleoftwocities0000mowa",
+      "isbn_10": [
+        "0194230473"
+      ],
+      "isbn_13": [
+        "9780194230476"
+      ],
+      "oclc_numbers": [
+        "1063377416",
+        "441079298",
+        "1021202018"
+      ],
+      "classifications": {},
+      "lc_classifications": [
+        "PR4571 .T3 2000"
+      ],
+      "latest_revision": 27,
+      "revision": 27,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2008-04-29T13:35:46.876380"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2023-12-19T21:04:03.806011"
+      }
+    },
+    {
+      "publishers": [
+        "Oxford University Press"
+      ],
+      "title": "A Tale of Two Cities",
+      "covers": [
+        7350922
+      ],
+      "isbn_13": [
+        "9780194237598"
+      ],
+      "publish_date": "2007",
+      "key": "/books/OL25683990M",
+      "works": [
+        {
+          "key": "/works/OL14926865W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "source_records": [
+        "bwb:9780194237598"
+      ],
+      "latest_revision": 7,
+      "revision": 7,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2015-06-09T13:27:38.918313"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2023-02-12T21:41:09.759595"
+      }
+    }
+  ]
+}

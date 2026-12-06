@@ -1,6 +1,7 @@
 """Records real Open Library responses used as test fixtures.
 
-Run from this folder:  python3 record_fixtures.py
+Run from this folder:  python3 record_fixtures.py            (records only fixtures that don't exist yet)
+                       python3 record_fixtures.py --force    (re-records everything; may change golden test results)
 Each request below is one the search pipeline makes for a golden test query
 (the brief's examples plus two edge cases). Responses are saved verbatim as
 <name>.json, and manifest.json records the URL and date of each.
@@ -8,6 +9,8 @@ Requests are spaced 1.2 s apart to stay well under Open Library's 3 req/s limit.
 """
 import datetime
 import json
+import os
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -48,6 +51,11 @@ REQUESTS = {
     "search_author-austen_sort-editions": search(author="austen", sort="editions"),
     "search_q-austen-bennet": search(q="austen bennet"),
     "search_title-pride-and-prejudice_author-jane-austen": search(title="pride and prejudice", author="jane austen"),
+    # work records, used to fill gaps (first year, covers, subtitle)
+    "work_OL27482W": "/works/OL27482W.json",
+    "work_OL219602W": "/works/OL219602W.json",
+    # editions with only a free-text "by" statement (no structured roles)
+    "editions_OL14926865W": "/works/OL14926865W/editions.json?limit=5",
     # twilight meyer
     "search_title-twilight_author-meyer": search(title="twilight", author="meyer"),
     "search_q-twilight-meyer": search(q="twilight meyer"),
@@ -55,8 +63,14 @@ REQUESTS = {
 
 
 def main():
+    force = "--force" in sys.argv
     manifest = {}
+    if os.path.exists("manifest.json"):
+        with open("manifest.json", encoding="utf-8") as f:
+            manifest = json.load(f)
     for name, path in REQUESTS.items():
+        if not force and os.path.exists(f"{name}.json"):
+            continue
         url = BASE + path
         request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
         with urllib.request.urlopen(request, timeout=30) as response:

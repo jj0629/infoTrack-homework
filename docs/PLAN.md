@@ -108,6 +108,10 @@ Decided:
 8. **Study guides by author**: a "A Tale of Two Cities" is credited to the author "SparkNotes". Variant detection also checks author names for study-guide publishers.
 9. **Keyword-search noise**: works with no connection to the query (e.g. "American Film" for `hobbit dickens`) are dropped; author-only results require the author to actually match (drops "The Moonstone" from a Dickens search).
 
+### Findings from Phase 3a (live Open Library)
+10. **Latency varies a lot**: repeat queries answer in 0.3–0.6 s, but a query Open Library hasn't seen recently took 7.2 s. Attempt timeout set to 10 s (20 s total with one retry); our response cache makes repeats instant; the orchestrator (Phase 4) runs the structured and keyword searches **in parallel** so two slow searches cost one wait.
+11. Edition "by" statements aren't always English (e.g. romanized Chinese "Ralph Mowat gai xie"); the parser only reads English role phrases and never guesses.
+
 ### Hypotheses (no expansion)
 - **Literal**: only words from the query; may classify tokens and fix obvious typos; **never adds title words**.
 - **Inferred**: only when the title is absent (character hints). Flagged, searched last, kept only if Open Library confirms, explanation says it was inferred.
