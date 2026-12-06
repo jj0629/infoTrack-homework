@@ -101,6 +101,13 @@ Decided:
 5. **Gemini EXPLAIN** (one batched call; also re-ranks within tier if `rerank=true`). Output validated per item; failures → Core template explanations for those items.
 6. **Api**: return results + `ai_assisted`.
 
+### More findings from the golden tests (Phase 2)
+5. **Duplicate author records**: a second "A Tale Of Two Cities" is filed under a different "Charles Dickens" author key. Authors count as the same person if their keys **or** normalized names match (used for duplicate merging and primary resolution).
+6. **Obscure exact-title books**: a one-edition 1977 book is literally titled "A tale two cities". **Exact title = same significant words in order (stopwords ignored)**, so Dickens's "A Tale of Two Cities" is also exact, and wins on editions (2,059 vs 1). Tier 3 example changed to `huckleberry twain`.
+7. **Translations**: stopwords are **English only**; otherwise "El hobbit" became an exact "Hobbit".
+8. **Study guides by author**: a "A Tale of Two Cities" is credited to the author "SparkNotes". Variant detection also checks author names for study-guide publishers.
+9. **Keyword-search noise**: works with no connection to the query (e.g. "American Film" for `hobbit dickens`) are dropped; author-only results require the author to actually match (drops "The Moonstone" from a Dickens search).
+
 ### Hypotheses (no expansion)
 - **Literal**: only words from the query; may classify tokens and fix obvious typos; **never adds title words**.
 - **Inferred**: only when the title is absent (character hints). Flagged, searched last, kept only if Open Library confirms, explanation says it was inferred.
@@ -113,9 +120,9 @@ Decided:
 4. Single-author works: that author is primary.
 
 ### Normalization (Core, both sides)
-- Text: Unicode decompose + strip accents, lowercase, `&`→`and`, strip punctuation, collapse whitespace.
+- Text: Unicode decompose + strip accents, lowercase, `&`→`and`, drop apostrophes/periods, other punctuation → space, collapse whitespace. English stopword list.
 - Titles: ignore leading article (the/a/an); compare **main title** (before `:` `;` ` / ` `, or `).
-  - **Exact**: normalized full or main title equal.
+  - **Exact**: same significant words in the same order (stopwords ignored, one-letter typo per word allowed), against the full or main title.
   - **Near**: every significant query title token present in candidate title, one-letter typo tolerance for tokens ≥ 5 chars.
 - Authors: collapse initials (`J. R. R.` → `jrr`); match when query name tokens ⊆ candidate name tokens.
 

@@ -1,0 +1,283 @@
+{
+  "numFound": 1477,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 1477,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "tale two cities",
+  "offset": null,
+  "docs": [
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 13301713,
+      "edition_count": 2059,
+      "first_publish_year": 1800,
+      "key": "/works/OL8193465W",
+      "title": "A Tale of Two Cities"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 8324921,
+      "edition_count": 1,
+      "first_publish_year": 1992,
+      "key": "/works/OL14869647W",
+      "title": "A Tale of Two Cities [adaptation]"
+    },
+    {
+      "author_key": [
+        "OL37436A",
+        "OL2222460A",
+        "OL21220A",
+        "OL3043138A",
+        "OL1658616A",
+        "OL1455051A"
+      ],
+      "author_name": [
+        "Geoffrey Chaucer",
+        "John E. Cunningham",
+        "Peter Ackroyd",
+        "Ted Stearn",
+        "V. A. Kolve",
+        "Glending Olson"
+      ],
+      "cover_i": 5767180,
+      "edition_count": 722,
+      "first_publish_year": 1478,
+      "key": "/works/OL531767W",
+      "title": "The Canterbury Tales"
+    },
+    {
+      "author_key": [
+        "OL2662757A",
+        "OL24638A"
+      ],
+      "author_name": [
+        "Ralph Mowat",
+        "Charles Dickens"
+      ],
+      "cover_i": 2328263,
+      "edition_count": 8,
+      "first_publish_year": 1995,
+      "key": "/works/OL14926865W",
+      "title": "A Tale of Two Cities [adaptation]"
+    },
+    {
+      "author_key": [
+        "OL20646A"
+      ],
+      "author_name": [
+        "Oscar Wilde"
+      ],
+      "cover_i": 10608467,
+      "edition_count": 508,
+      "first_publish_year": 1888,
+      "key": "/works/OL8269770W",
+      "title": "The Happy Prince and other tales"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 15074492,
+      "edition_count": 41,
+      "first_publish_year": 1952,
+      "key": "/works/OL14869944W",
+      "title": "A Tale of Two Cities with Connections"
+    },
+    {
+      "author_key": [
+        "OL2678349A"
+      ],
+      "author_name": [
+        "Lucinda Hawksley"
+      ],
+      "cover_i": 8327602,
+      "edition_count": 4,
+      "first_publish_year": 1967,
+      "key": "/works/OL8053139W",
+      "title": "A Tale of Two Cities [adaptation]"
+    },
+    {
+      "author_key": [
+        "OL18271A",
+        "OL589880A"
+      ],
+      "author_name": [
+        "Charles Lamb",
+        "Mary Lamb"
+      ],
+      "cover_i": 12569842,
+      "edition_count": 255,
+      "first_publish_year": 1800,
+      "key": "/works/OL44841W",
+      "title": "Tales from Shakespeare [20 tales]"
+    },
+    {
+      "author_key": [
+        "OL5817695A"
+      ],
+      "author_name": [
+        "H. R. Jamison"
+      ],
+      "edition_count": 1,
+      "first_publish_year": 1977,
+      "key": "/works/OL12878619W",
+      "title": "A tale two cities"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "edition_count": 88,
+      "first_publish_year": 1800,
+      "key": "/works/OL40490296W",
+      "title": "Tale of Two Cities"
+    },
+    {
+      "author_key": [
+        "OL26320A",
+        "OL2623360A"
+      ],
+      "author_name": [
+        "J.R.R. Tolkien",
+        "Christopher Tolkien"
+      ],
+      "cover_i": 8220093,
+      "edition_count": 22,
+      "first_publish_year": 1984,
+      "key": "/works/OL27469W",
+      "title": "The Book of Lost Tales [2/2]"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 10459403,
+      "edition_count": 1,
+      "first_publish_year": 2008,
+      "key": "/works/OL22433334W",
+      "title": "Tale Two Cities+cd"
+    },
+    {
+      "author_key": [
+        "OL2964716A"
+      ],
+      "author_name": [
+        "SparkNotes"
+      ],
+      "cover_i": 8327599,
+      "edition_count": 5,
+      "first_publish_year": 2002,
+      "key": "/works/OL14926883W",
+      "title": "A Tale of Two Cities"
+    },
+    {
+      "author_key": [
+        "OL39125A"
+      ],
+      "author_name": [
+        "Sue Townsend"
+      ],
+      "cover_i": 6807926,
+      "edition_count": 10,
+      "first_publish_year": 1988,
+      "key": "/works/OL15844817W",
+      "title": "Rebuilding Coventry"
+    },
+    {
+      "author_key": [
+        "OL3147080A"
+      ],
+      "author_name": [
+        "Jonathan Conlin"
+      ],
+      "cover_i": 11003375,
+      "edition_count": 6,
+      "first_publish_year": 2013,
+      "key": "/works/OL19705680W",
+      "title": "Tales of two cities"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 15048753,
+      "edition_count": 8,
+      "first_publish_year": 1946,
+      "key": "/works/OL43318590W",
+      "title": "A Tale Of Two Cities"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "edition_count": 21,
+      "first_publish_year": 1859,
+      "key": "/works/OL41093956W",
+      "title": "Tale of Two Cities"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "edition_count": 21,
+      "first_publish_year": 2015,
+      "key": "/works/OL41601835W",
+      "title": "Tale of Two Cities"
+    },
+    {
+      "author_key": [
+        "OL24137A"
+      ],
+      "author_name": [
+        "Ray Bradbury"
+      ],
+      "cover_i": 9223641,
+      "edition_count": 20,
+      "first_publish_year": 1990,
+      "key": "/works/OL103180W",
+      "title": "A graveyard for lunatics"
+    },
+    {
+      "author_key": [
+        "OL2462233A"
+      ],
+      "author_name": [
+        "Marie Kalil"
+      ],
+      "cover_i": 8329735,
+      "edition_count": 3,
+      "first_publish_year": 2000,
+      "key": "/works/OL7796769W",
+      "title": "CliffsNotes Dickens' A Tale of Two Cities"
+    }
+  ]
+}

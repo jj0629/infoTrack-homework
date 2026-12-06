@@ -1,0 +1,82 @@
+{
+  "search_title-hobbit_author-tolkien": {
+    "url": "https://openlibrary.org/search.json?title=hobbit&author=tolkien&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:35Z"
+  },
+  "search_q-tolkien-hobbit-illustrated-deluxe-1937": {
+    "url": "https://openlibrary.org/search.json?q=tolkien+hobbit+illustrated+deluxe+1937&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:36Z"
+  },
+  "editions_OL219602W": {
+    "url": "https://openlibrary.org/works/OL219602W/editions.json?limit=5",
+    "recorded_utc": "2026-12-06T22:07:38Z"
+  },
+  "search_title-hobbit_author-dixon": {
+    "url": "https://openlibrary.org/search.json?title=hobbit&author=dixon&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:39Z"
+  },
+  "search_q-hobbit-dixon": {
+    "url": "https://openlibrary.org/search.json?q=hobbit+dixon&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:41Z"
+  },
+  "search_title-hobbit_author-dickens": {
+    "url": "https://openlibrary.org/search.json?title=hobbit&author=dickens&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:43Z"
+  },
+  "search_q-hobbit-dickens": {
+    "url": "https://openlibrary.org/search.json?q=hobbit+dickens&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:44Z"
+  },
+  "search_title-hobbit": {
+    "url": "https://openlibrary.org/search.json?title=hobbit&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:46Z"
+  },
+  "search_author-dickens_sort-editions": {
+    "url": "https://openlibrary.org/search.json?author=dickens&sort=editions&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:47Z"
+  },
+  "search_q-dickens": {
+    "url": "https://openlibrary.org/search.json?q=dickens&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:50Z"
+  },
+  "search_title-tale-two-cities": {
+    "url": "https://openlibrary.org/search.json?title=tale+two+cities&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:52Z"
+  },
+  "search_q-tale-two-cities": {
+    "url": "https://openlibrary.org/search.json?q=tale+two+cities&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:53Z"
+  },
+  "search_title-huckleberry_author-mark": {
+    "url": "https://openlibrary.org/search.json?title=huckleberry&author=mark&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:55Z"
+  },
+  "search_q-mark-huckleberry": {
+    "url": "https://openlibrary.org/search.json?q=mark+huckleberry&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:57Z"
+  },
+  "search_title-adventures-of-huckleberry-finn_author-mark-twain": {
+    "url": "https://openlibrary.org/search.json?title=adventures+of+huckleberry+finn&author=mark+twain&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:07:59Z"
+  },
+  "search_author-austen_sort-editions": {
+    "url": "https://openlibrary.org/search.json?author=austen&sort=editions&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:08:00Z"
+  },
+  "search_q-austen-bennet": {
+    "url": "https://openlibrary.org/search.json?q=austen+bennet&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:08:04Z"
+  },
+  "search_title-pride-and-prejudice_author-jane-austen": {
+    "url": "https://openlibrary.org/search.json?title=pride+and+prejudice&author=jane+austen&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:08:07Z"
+  },
+  "search_title-twilight_author-meyer": {
+    "url": "https://openlibrary.org/search.json?title=twilight&author=meyer&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:08:09Z"
+  },
+  "search_q-twilight-meyer": {
+    "url": "https://openlibrary.org/search.json?q=twilight+meyer&fields=key%2Ctitle%2Csubtitle%2Cauthor_key%2Cauthor_name%2Cfirst_publish_year%2Ccover_i%2Cedition_count&limit=20",
+    "recorded_utc": "2026-12-06T22:08:12Z"
+  }
+}

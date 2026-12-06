@@ -1,0 +1,284 @@
+{
+  "numFound": 1067,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 1067,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "mark huckleberry",
+  "offset": null,
+  "docs": [
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "cover_i": 8157718,
+      "edition_count": 2623,
+      "first_publish_year": 1876,
+      "key": "/works/OL53908W",
+      "title": "Adventures of Huckleberry Finn"
+    },
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "cover_i": 12374727,
+      "edition_count": 68,
+      "first_publish_year": 1922,
+      "key": "/works/OL16025215W",
+      "title": "Novels (Adventures of Huckleberry Finn / Adventures of Tom Sawyer)"
+    },
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "cover_i": 12043351,
+      "edition_count": 879,
+      "first_publish_year": 1817,
+      "key": "/works/OL53919W",
+      "title": "The Adventures of Tom Sawyer"
+    },
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "edition_count": 161,
+      "first_publish_year": 1960,
+      "key": "/works/OL37513138W",
+      "title": "The Adventures of Huckleberry Finn"
+    },
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "cover_i": 8221267,
+      "edition_count": 756,
+      "first_publish_year": 1881,
+      "key": "/works/OL53994W",
+      "title": "The Prince and the Pauper"
+    },
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "cover_i": 9165528,
+      "edition_count": 408,
+      "first_publish_year": 1872,
+      "key": "/works/OL54059W",
+      "title": "Roughing It"
+    },
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "cover_i": 9164717,
+      "edition_count": 157,
+      "first_publish_year": 1883,
+      "key": "/works/OL53959W",
+      "title": "Life on the Mississippi"
+    },
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "cover_i": 8923621,
+      "edition_count": 276,
+      "first_publish_year": 1897,
+      "key": "/works/OL54147W",
+      "title": "Tom Sawyer, Detective"
+    },
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "cover_i": 9162125,
+      "edition_count": 333,
+      "first_publish_year": 1894,
+      "key": "/works/OL413674W",
+      "title": "Tom Sawyer Abroad"
+    },
+    {
+      "author_key": [
+        "OL22428A",
+        "OL18319A"
+      ],
+      "author_name": [
+        "Garrison Keillor",
+        "Mark Twain"
+      ],
+      "cover_i": 1237481,
+      "edition_count": 4,
+      "first_publish_year": 1886,
+      "key": "/works/OL14910638W",
+      "title": "The Adventures of Huckleberry Finn"
+    },
+    {
+      "edition_count": 1,
+      "first_publish_year": 1968,
+      "key": "/works/OL31368751W",
+      "title": "Twain's, Mark, \"Huckleberry Finn\", Notes on (Study Aid)"
+    },
+    {
+      "author_key": [
+        "OL9937375A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "cover_i": 15370915,
+      "edition_count": 26,
+      "first_publish_year": 1817,
+      "key": "/works/OL31980474W",
+      "title": "The Adventures of Huckleberry Finn"
+    },
+    {
+      "author_key": [
+        "OL2198159A"
+      ],
+      "author_name": [
+        "Barry Alan Marks"
+      ],
+      "cover_i": 9288610,
+      "edition_count": 6,
+      "first_publish_year": 1959,
+      "key": "/works/OL147831W",
+      "title": "Mark Twain's Huckleberry Finn"
+    },
+    {
+      "author_key": [
+        "OL26681A",
+        "OL18319A",
+        "OL24527A",
+        "OL29497A"
+      ],
+      "author_name": [
+        "Nathaniel Hawthorne",
+        "Mark Twain",
+        "Stephen Crane",
+        "Herman Melville"
+      ],
+      "cover_i": 8755897,
+      "edition_count": 20,
+      "first_publish_year": 1969,
+      "key": "/works/OL14876179W",
+      "title": "Adventures of Huckleberry Finn / Billy Budd / Red Badge of Courage / Scarlet Letter"
+    },
+    {
+      "author_key": [
+        "OL29809A",
+        "OL27507A",
+        "OL217926A",
+        "OL1811821A",
+        "OL1459920A",
+        "OL3252586A",
+        "OL951225A",
+        "OL1190756A"
+      ],
+      "author_name": [
+        "Harold Bloom",
+        "Leo Marx",
+        "J. Hillis Miller",
+        "Michael J. Hoffman",
+        "Neil Schmitz",
+        "Nancy Walker",
+        "James M. Cox",
+        "Cleo McNelly Kearns"
+      ],
+      "cover_i": 8759835,
+      "edition_count": 6,
+      "first_publish_year": 1986,
+      "key": "/works/OL14941864W",
+      "title": "The Adventures of Huckleberry Finn"
+    },
+    {
+      "author_key": [
+        "OL2662747A"
+      ],
+      "author_name": [
+        "Diane Mowat"
+      ],
+      "cover_i": 14325711,
+      "edition_count": 7,
+      "first_publish_year": 1995,
+      "key": "/works/OL16241435W",
+      "title": "Adventures of Huckleberry Finn [adaptation]"
+    },
+    {
+      "author_key": [
+        "OL947557A"
+      ],
+      "author_name": [
+        "Deidre S. Laiken"
+      ],
+      "cover_i": 6793333,
+      "edition_count": 8,
+      "first_publish_year": 1979,
+      "key": "/works/OL4619989W",
+      "title": "Adventures of Huckleberry Finn [adaptation]"
+    },
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "edition_count": 11,
+      "first_publish_year": 2020,
+      "key": "/works/OL36339042W",
+      "title": "Adventures of Huckleberry Finn"
+    },
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "cover_i": 14913522,
+      "edition_count": 9,
+      "first_publish_year": 1927,
+      "key": "/works/OL43042460W",
+      "title": "The Adventures of Huckleberry Finn"
+    },
+    {
+      "author_key": [
+        "OL18319A"
+      ],
+      "author_name": [
+        "Mark Twain"
+      ],
+      "cover_i": 14864584,
+      "edition_count": 7,
+      "first_publish_year": 1899,
+      "key": "/works/OL42970556W",
+      "title": "The Adventures of Huckleberry Finn"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "numFound": 9637,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 9637,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "",
+  "offset": null,
+  "docs": [
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 12875748,
+      "edition_count": 3196,
+      "first_publish_year": 1843,
+      "key": "/works/OL32466W",
+      "title": "A Christmas Carol"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 13300802,
+      "edition_count": 2211,
+      "first_publish_year": 1822,
+      "key": "/works/OL8193478W",
+      "title": "Oliver Twist"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 13301713,
+      "edition_count": 2059,
+      "first_publish_year": 1800,
+      "key": "/works/OL8193465W",
+      "title": "A Tale of Two Cities"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 13322313,
+      "edition_count": 1489,
+      "first_publish_year": 1861,
+      "key": "/works/OL8721462W",
+      "title": "Great Expectations"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 8236916,
+      "edition_count": 1028,
+      "first_publish_year": 1854,
+      "key": "/works/OL8193387W",
+      "title": "Hard Times"
+    },
+    {
+      "author_key": [
+        "OL22358A"
+      ],
+      "author_name": [
+        "Wilkie Collins"
+      ],
+      "cover_i": 8237041,
+      "edition_count": 1015,
+      "first_publish_year": 1800,
+      "key": "/works/OL176092W",
+      "title": "The Moonstone"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 1048892,
+      "edition_count": 846,
+      "first_publish_year": 1800,
+      "key": "/works/OL8662242W",
+      "title": "David Copperfield"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 13119794,
+      "edition_count": 826,
+      "first_publish_year": 1800,
+      "key": "/works/OL14869167W",
+      "title": "The Old Curiosity Shop"
+    },
+    {
+      "author_key": [
+        "OL22358A",
+        "OL15509566A",
+        "OL9597290A"
+      ],
+      "author_name": [
+        "Wilkie Collins",
+        "John McLenan",
+        "Summit Press Staff"
+      ],
+      "cover_i": 4684227,
+      "edition_count": 790,
+      "first_publish_year": 1800,
+      "key": "/works/OL176045W",
+      "title": "The Woman in White"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 9284868,
+      "edition_count": 774,
+      "first_publish_year": 1846,
+      "key": "/works/OL14868783W",
+      "title": "The Cricket on the Hearth"
+    },
+    {
+      "author_key": [
+        "OL24638A",
+        "OL5234998A",
+        "OL10102758A"
+      ],
+      "author_name": [
+        "Charles Dickens",
+        "Edward Stirling",
+        "Shahid Akram"
+      ],
+      "cover_i": 9285597,
+      "edition_count": 646,
+      "first_publish_year": 1846,
+      "key": "/works/OL14868497W",
+      "title": "The Battle of Life"
+    },
+    {
+      "author_key": [
+        "OL24638A",
+        "OL10482366A",
+        "OL2523172A",
+        "OL10920069A",
+        "OL1160499A"
+      ],
+      "author_name": [
+        "Charles Dickens",
+        "Samuel Luke Fildes",
+        "Charles Bernard Derosne",
+        "TC",
+        "John Cuming Walters"
+      ],
+      "cover_i": 8243336,
+      "edition_count": 598,
+      "first_publish_year": 1870,
+      "key": "/works/OL8763148W",
+      "title": "The mystery of Edwin Drood"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 13130696,
+      "edition_count": 539,
+      "first_publish_year": 1800,
+      "key": "/works/OL8763776W",
+      "title": "The Pickwick Papers"
+    },
+    {
+      "author_key": [
+        "OL24638A",
+        "OL2644761A",
+        "OL9635236A",
+        "OL10042951A",
+        "OL11335325A",
+        "OL64146A"
+      ],
+      "author_name": [
+        "Charles Dickens",
+        "Richard Doyle",
+        "William Clarkson Stanfield",
+        "Sajad Hussain",
+        "Oscar Ellis",
+        "Michael Clay Thompson"
+      ],
+      "cover_i": 9284863,
+      "edition_count": 441,
+      "first_publish_year": 1800,
+      "key": "/works/OL14868619W",
+      "title": "The Chimes"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 9279273,
+      "edition_count": 418,
+      "first_publish_year": 1850,
+      "key": "/works/OL14868510W",
+      "title": "Bleak House"
+    },
+    {
+      "author_key": [
+        "OL22358A"
+      ],
+      "author_name": [
+        "Wilkie Collins"
+      ],
+      "cover_i": 12968342,
+      "edition_count": 417,
+      "first_publish_year": 1852,
+      "key": "/works/OL176086W",
+      "title": "Basil"
+    },
+    {
+      "author_key": [
+        "OL24638A"
+      ],
+      "author_name": [
+        "Charles Dickens"
+      ],
+      "cover_i": 9283905,
+      "edition_count": 393,
+      "first_publish_year": 1800,
+      "key": "/works/OL13114895W",
+      "title": "The Life and Adventures of Nicholas Nickleby"
+    },
+    {
+      "author_key": [
+        "OL22358A",
+        "OL9651358A",
+        "OL8156397A"
+      ],
+      "author_name": [
+        "Wilkie Collins",
+        "Camille de Cendrey",
+        "Jenny Bourne Taylor"
+      ],
+      "cover_i": 6396941,
+      "edition_count": 384,
+      "first_publish_year": 1875,
+      "key": "/works/OL176081W",
+      "title": "The Law and the Lady"
+    },
+    {
+      "author_key": [
+        "OL24638A",
+        "OL9163357A"
+      ],
+      "author_name": [
+        "Charles Dickens",
+        "Pedro Tena"
+      ],
+      "cover_i": 9284872,
+      "edition_count": 369,
+      "first_publish_year": 1776,
+      "key": "/works/OL14868771W",
+      "title": "The uncommercial traveller"
+    },
+    {
+      "author_key": [
+        "OL24638A",
+        "OL11082328A"
+      ],
+      "author_name": [
+        "Charles Dickens",
+        "Eileen Warren Norris"
+      ],
+      "cover_i": 9283961,
+      "edition_count": 352,
+      "first_publish_year": 1840,
+      "key": "/works/OL8300174W",
+      "title": "Barnaby Rudge"
+    }
+  ]
+}

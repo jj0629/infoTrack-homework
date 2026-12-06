@@ -1,0 +1,276 @@
+{
+  "numFound": 141,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 141,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "twilight meyer",
+  "offset": null,
+  "docs": [
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 12641977,
+      "edition_count": 133,
+      "first_publish_year": 2005,
+      "key": "/works/OL5720023W",
+      "title": "Twilight"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 12643410,
+      "edition_count": 94,
+      "first_publish_year": 2006,
+      "key": "/works/OL5720025W",
+      "title": "Eclipse"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 9946539,
+      "edition_count": 11,
+      "first_publish_year": 2020,
+      "key": "/works/OL20781257W",
+      "title": "Midnight Sun"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 12643406,
+      "edition_count": 88,
+      "first_publish_year": 2006,
+      "key": "/works/OL5720027W",
+      "title": "New Moon"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 12643419,
+      "edition_count": 90,
+      "first_publish_year": 2000,
+      "key": "/works/OL5720022W",
+      "title": "Breaking Dawn"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 9338703,
+      "edition_count": 6,
+      "first_publish_year": 2015,
+      "key": "/works/OL20670162W",
+      "subtitle": "Twilight Reimagined Tenth Anniversary Edition",
+      "title": "Life and Death"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 6719625,
+      "edition_count": 3,
+      "first_publish_year": 2008,
+      "key": "/works/OL13646734W",
+      "title": "The Twilight Saga"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 2378895,
+      "edition_count": 1,
+      "first_publish_year": 2007,
+      "key": "/works/OL5720031W",
+      "title": "The Twilight Collection (Twilight)"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 6719659,
+      "edition_count": 1,
+      "first_publish_year": 2010,
+      "key": "/works/OL15031342W",
+      "subtitle": "The Official Illustrated Guide",
+      "title": "The Twilight Saga"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 13245085,
+      "edition_count": 5,
+      "first_publish_year": 2008,
+      "key": "/works/OL25111861W",
+      "title": "Twilight Saga"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 11333425,
+      "edition_count": 5,
+      "first_publish_year": 2015,
+      "key": "/works/OL21816781W",
+      "subtitle": "Life and Death Dual Edition",
+      "title": "Twilight Special Tenth Anniversary Edition"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 7777702,
+      "edition_count": 1,
+      "first_publish_year": 2012,
+      "key": "/works/OL17538031W",
+      "subtitle": "Collector's Edition Graphic Novel",
+      "title": "Twilight"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 7399497,
+      "edition_count": 2,
+      "first_publish_year": 2008,
+      "key": "/works/OL15170486W",
+      "title": "The Twilight Saga Collection"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 12672932,
+      "edition_count": 1,
+      "first_publish_year": 2011,
+      "key": "/works/OL27689759W",
+      "title": "Saga Crepúsculo"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 7240670,
+      "edition_count": 2,
+      "first_publish_year": 2005,
+      "key": "/works/OL15944336W",
+      "title": "The twilight saga"
+    },
+    {
+      "author_key": [
+        "OL1482659A",
+        "OL3106360A"
+      ],
+      "author_name": [
+        "Ellen Hopkins",
+        "Leah Wilson"
+      ],
+      "cover_i": 6434661,
+      "edition_count": 3,
+      "first_publish_year": 2008,
+      "key": "/works/OL15177658W",
+      "title": "A New Dawn: Your Favorite Authors on Stephenie Meyer's Twilight Series"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 13841588,
+      "edition_count": 2,
+      "first_publish_year": 2009,
+      "key": "/works/OL25109103W",
+      "title": "Twilight Saga Collection"
+    },
+    {
+      "author_key": [
+        "OL11011083A"
+      ],
+      "author_name": [
+        "David Martinelli"
+      ],
+      "edition_count": 1,
+      "first_publish_year": 2019,
+      "key": "/works/OL29810340W",
+      "title": "Stephanie Meyer's the Twilight Saga Continues"
+    },
+    {
+      "author_key": [
+        "OL1391085A"
+      ],
+      "author_name": [
+        "Stephenie Meyer"
+      ],
+      "cover_i": 7751377,
+      "edition_count": 1,
+      "first_publish_year": 2012,
+      "key": "/works/OL17524847W",
+      "title": "Twilight\r\n            \r\n                Twilight The Graphic Novel Quality Paperback"
+    },
+    {
+      "author_key": [
+        "OL217689A"
+      ],
+      "author_name": [
+        "George W. Beahm"
+      ],
+      "cover_i": 10732765,
+      "edition_count": 4,
+      "first_publish_year": 2009,
+      "key": "/works/OL24250261W",
+      "title": "Bedazzled"
+    }
+  ]
+}

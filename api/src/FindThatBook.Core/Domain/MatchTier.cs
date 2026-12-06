@@ -28,14 +28,14 @@ public static class TierDefinitions
     public static IReadOnlyList<TierDefinition> All { get; } =
     [
         new(MatchTier.ExactTitlePrimaryAuthor, "Exact title + primary author",
-            "The title matches exactly (ignoring case, punctuation, a leading \"The/A/An\" and subtitles), and the author you named is a primary author of the work, or you named no author.",
+            "The title matches exactly (ignoring case, punctuation, small words like \"the\" and \"of\", and subtitles), and the author you named is a primary author of the work, or you named no author.",
             "tolkien hobbit", "The Hobbit (1937), J.R.R. Tolkien"),
         new(MatchTier.ExactTitleContributor, "Exact title + contributor",
             "The title matches exactly, but the person you named is only a contributor to the work, such as an illustrator, editor or adaptor.",
             "hobbit dixon", "The Hobbit graphic novel: Dixon is the adaptor, Tolkien the author"),
         new(MatchTier.NearTitle, "Near title + author",
             "Every meaningful word of your title appears in the book's title (one-letter typos allowed), and the author matches or you named none.",
-            "tale two cities", "A Tale of Two Cities, Charles Dickens"),
+            "huckleberry twain", "Adventures of Huckleberry Finn, Mark Twain"),
         new(MatchTier.AuthorOnly, "Author only",
             "You named an author but no title, so these are that author's most widely published works.",
             "dickens", "Charles Dickens's most widely published works"),

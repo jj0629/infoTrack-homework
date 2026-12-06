@@ -12,9 +12,12 @@ public static class TextNormalizer
 {
     private static readonly FrozenSet<string> LeadingArticles = FrozenSet.ToFrozenSet(["the", "a", "an"]);
 
-    /// <summary>Words that carry no meaning for matching ("tale two cities" should match "A Tale of Two Cities").</summary>
+    /// <summary>
+    /// Words that carry no meaning for matching ("tale two cities" should match "A Tale of Two Cities").
+    /// English only on purpose: "El hobbit" is a translation, and shouldn't count as an exact "Hobbit".
+    /// </summary>
     public static readonly FrozenSet<string> Stopwords = FrozenSet.ToFrozenSet(
-        ["a", "an", "the", "of", "and", "or", "in", "on", "at", "to", "for", "with", "by", "from", "de", "la", "le", "el", "les", "los", "der", "die", "das"]);
+        ["a", "an", "the", "of", "and", "or", "in", "on", "at", "to", "for", "with", "by", "from"]);
 
     // A title's subtitle starts at the first of these (checked on the raw text, before punctuation is removed).
     private static readonly string[] SubtitleSeparators = [":", ";", " / ", ", or,", ", or "];
