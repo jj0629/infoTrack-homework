@@ -24,10 +24,10 @@ public sealed class OpenLibraryOptions
 
     /// <summary>
     /// Timeout for one attempt. Open Library answers repeat queries in under a second but can take
-    /// 7+ seconds for a query it hasn't seen recently, so this is generous.
+    /// 7+ seconds for a query it hasn't seen recently. Kept under the 10-second search budget.
     /// </summary>
-    public int AttemptTimeoutSeconds { get; set; } = 10;
+    public int AttemptTimeoutSeconds { get; set; } = 7;
 
-    /// <summary>Timeout across all attempts (including the retry).</summary>
-    public int TotalTimeoutSeconds { get; set; } = 20;
+    /// <summary>Timeout across all attempts (including the retry). The search budget usually ends things sooner.</summary>
+    public int TotalTimeoutSeconds { get; set; } = 15;
 }

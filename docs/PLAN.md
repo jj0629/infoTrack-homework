@@ -68,7 +68,12 @@ Decided:
 - **snake_case JSON** globally, to match the brief's sample (`title`, `author`, `first_publish_year`, `explanation` + additive fields).
 - Response shape: `query`, `ai_assisted`, `interpretation` (hypotheses used), `results[]` with `title`, `author`, `first_publish_year`, `explanation`, `match_tier`, `primary_authors[{name,key}]`, `contributors[]`, `work_key`, `open_library_url`, `cover_url`.
 - Errors as ProblemDetails: `400` invalid `q` (blank / >200 chars); `200` + empty `results` for no matches; `200` degraded when Gemini fails; `503` when Open Library fails; `500` generic with trace id, no stack trace.
-- CancellationToken threaded end to end; overall request budget ~15s on top of per-call timeouts.
+- CancellationToken threaded end to end. **Overall search budget: 10 s** (configurable), with time-aware degradation instead of one hard cutoff:
+  - Gemini extract: ≤ ~2.5 s, else fallback parser (search continues).
+  - Open Library searches (parallel): remaining time; if they can't finish → **504** "Search took too long, please try again" (Open Library usually finishes and caches the query, so a retry is fast).
+  - Extra search rounds, edition roles, gap-fill: only if ≥ ~1.5 s remains; otherwise skipped (slightly less refined results).
+  - Gemini explain: remaining time, ≤ ~2.5 s, else templates.
+  - Open Library attempt timeout lowered to 7 s to fit.
 - **Endpoint rate limiting**: ASP.NET built-in limiter, per client IP, **configurable at startup** (`RateLimiting:Enabled`, `PermitLimit`, `WindowSeconds`; env overrides in compose). Set high for the demo. Returns `429` ProblemDetails. Use forwarded-headers middleware so the client IP behind nginx is correct.
 
 - **`ai_assisted`** (single top-level boolean): `true` only if Gemini did both extraction and explanations; `false` if any step fell back (incl. a single explanation failing validation). Which step fell back is recorded in logs, not the response. Explanations never contain system-status text; they stay grounded "why this book" sentences (template versions when degraded). UI shows a banner when `false`.
@@ -171,6 +176,8 @@ Extract 4-digit year, drop edition descriptor words, remaining tokens → keywor
 - Log per-step timings and Gemini `usageMetadata`.
 
 ### Tests (Core/Infrastructure)
+Tests that depend on real elapsed time (delays, timeouts, rate limits) carry `[Trait("Category", "Timing")]`, so a flaky failure is recognisable as timing-related and the group can be run or excluded with `--filter-trait` / `--filter-not-trait "Category=Timing"`.
+
 Golden cases from the brief against **recorded real Open Library JSON**: `dickens`, `tale two cities`, `tolkien hobbit illustrated deluxe 1937`, `mark huckleberry`, `austen bennet`, `twilight meyer`, plus `hobbit dixon` (tier 2) and `hobbit dickens` (tier 5).
 
 ## 4. Frontend (agreed)

@@ -1,3 +1,11 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <!-- Domain, normalization, matching and orchestration. Depends on nothing else in the solution. -->
+  <ItemGroup>
+    <!-- Interfaces only, for per-step timing logs. -->
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Lets the tests reach internal helpers without making them public. -->
+    <InternalsVisibleTo Include="FindThatBook.Core.Tests" />
+  </ItemGroup>
 </Project>

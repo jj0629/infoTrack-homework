@@ -111,6 +111,7 @@ public sealed class OpenLibraryClientTests
     }
 
     [Fact]
+    [Trait(TestCategories.Key, TestCategories.Timing)]
     public async Task Cancellation_by_the_caller_is_not_an_outage()
     {
         var catalog = OpenLibraryHost.Create(new FakeHttpHandler(async (_, ct) =>
@@ -125,6 +126,7 @@ public sealed class OpenLibraryClientTests
     }
 
     [Fact]
+    [Trait(TestCategories.Key, TestCategories.Timing)]
     public async Task Requests_are_spaced_out_by_the_shared_rate_limit()
     {
         var network = new FakeHttpHandler(_ => Fixture("search_q-dickens"));
