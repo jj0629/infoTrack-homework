@@ -1,5 +1,10 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
   <!-- HTTP layer only: endpoints, configuration, error handling, docs. -->
+  <PropertyGroup>
+    <!-- Development secrets (the Gemini key) live outside the repo: dotnet user-secrets set "Gemini:ApiKey" "…" -->
+    <UserSecretsId>findthatbook-api</UserSecretsId>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
     <PackageReference Include="Scalar.AspNetCore" />

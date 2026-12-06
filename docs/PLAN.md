@@ -114,7 +114,7 @@ Decided:
 9. **Keyword-search noise**: works with no connection to the query (e.g. "American Film" for `hobbit dickens`) are dropped; author-only results require the author to actually match (drops "The Moonstone" from a Dickens search).
 
 ### Findings from Phase 3a (live Open Library)
-10. **Latency varies a lot**: repeat queries answer in 0.3–0.6 s, but a query Open Library hasn't seen recently took 7.2 s. Attempt timeout set to 10 s (20 s total with one retry); our response cache makes repeats instant; the orchestrator (Phase 4) runs the structured and keyword searches **in parallel** so two slow searches cost one wait.
+10. **Latency (corrected in Phase 4b)**: Claude's sandbox measured some Open Library requests at ~7.2 s, but those turned out to be its own egress proxy dropping connections (same ~7.2 s signature, "connection reset" from another HTTP stack). Open Library itself answered in 0.3–0.6 s. Real-world latency is **to be measured on Justin's machine**. The 10 s budget, 7 s attempt timeout, parallel first-round searches and response cache stay as safety margins. Repeat searches are served from our cache in ~5 ms.
 11. Edition "by" statements aren't always English (e.g. romanized Chinese "Ralph Mowat gai xie"); the parser only reads English role phrases and never guesses.
 
 ### Hypotheses (no expansion)
@@ -158,6 +158,7 @@ Within-tier order (sort-key priority): literal before inferred → query year ma
 - **Live-verified** (Justin's key, `gemini-3.5-flash-lite`): `responseFormat.text.mimeType` must be the enum name **`APPLICATION_JSON`** — the guide's example string `"application/json"` is rejected with a 400. Error responses now include Google's own message (never the key), which is how this was found.
 - **No retry on 429** (wastes quota; fallback is instant); one retry on network errors, timeouts and 5xx.
 - **No-expansion enforced in Core** (`HypothesisGuard`), not just the prompt: a literal hypothesis containing words the user didn't type (beyond one-letter typo fixes), or a year they didn't type, is dropped. Max 3 hypotheses, max 1 inferred, and the inferred one always keeps its slot.
+- **Status probes** (Phase 4b): Open Library = one tiny uncached search (`q=hobbit&limit=1`; `q=the` is rejected with 422); Gemini = `models.get` for the configured model (checks key + model, no generation quota). Own HttpClients, 3 s timeout, no retry; results cached 60 s.
 - Every explanation is checked (one line, ≤ 40 words / 300 chars, no markdown or links, known id, once); failures fall back to the template per candidate.
 - Live tests (`LiveGeminiTests`) run only when `GEMINI_API_KEY` is set in the environment.
 - **Plain typed HttpClient** (no SDK); key in `x-goog-api-key` header.

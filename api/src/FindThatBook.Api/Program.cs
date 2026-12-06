@@ -1,7 +1,10 @@
 using System.Diagnostics;
 using System.Text.Json;
 using System.Text.Json.Serialization;
+using FindThatBook.Api.Endpoints;
+using FindThatBook.Api.Setup;
 using Microsoft.AspNetCore.HttpLogging;
+using Microsoft.Extensions.Options;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -24,7 +27,7 @@ builder.Services.AddProblemDetails(options =>
             Activity.Current?.TraceId.ToString() ?? context.HttpContext.TraceIdentifier;
     });
 
-// One summary log line per request: method, path, status and duration.
+// One summary log line per request: method, path, status and duration. Query strings aren't logged.
 builder.Services.AddHttpLogging(options =>
 {
     options.LoggingFields = HttpLoggingFields.RequestMethod | HttpLoggingFields.RequestPath
@@ -34,12 +37,19 @@ builder.Services.AddHttpLogging(options =>
 
 builder.Services.AddOpenApi();
 builder.Services.AddHealthChecks();
+builder.Services.AddFindThatBook(builder.Configuration);
 
 var app = builder.Build();
+
+if (app.Services.GetRequiredService<IOptions<ReverseProxyOptions>>().Value.TrustForwardedHeaders)
+{
+    app.UseForwardedHeaders(); // first, so everything after sees the real client IP
+}
 
 app.UseExceptionHandler();   // unhandled exceptions → 500 ProblemDetails (no stack trace outside Development)
 app.UseStatusCodePages();    // empty error responses (e.g. 404) → ProblemDetails
 app.UseHttpLogging();
+app.UseRateLimiter();
 
 if (app.Environment.IsDevelopment())
 {
@@ -47,8 +57,9 @@ if (app.Environment.IsDevelopment())
     app.MapScalarApiReference();    // interactive API docs at /scalar
 }
 
-// Liveness only: says the API process is up. Third-party status gets its own endpoint later (/api/status).
+// Liveness only: says the API process is up. Outside services are reported by /api/status.
 app.MapHealthChecks("/health");
+app.MapBookEndpoints();
 
 app.Run();
 

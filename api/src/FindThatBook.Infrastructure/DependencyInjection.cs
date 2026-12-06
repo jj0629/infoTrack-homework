@@ -41,8 +41,20 @@ public static class DependencyInjection
         });
         builder.AddHttpMessageHandler<OpenLibraryThrottlingHandler>();
 
+        // Status probe: its own client, short timeout, no retry (a status check should answer quickly).
+        services.AddHttpClient<OpenLibraryProbe>(http =>
+        {
+            http.BaseAddress = new Uri(settings.BaseUrl);
+            http.Timeout = ProbeTimeout;
+            http.DefaultRequestHeaders.UserAgent.TryParseAdd(UserAgent(settings.ContactEmail));
+        }).AddHttpMessageHandler<OpenLibraryThrottlingHandler>();
+        services.AddTransient<IDependencyProbe>(sp => sp.GetRequiredService<OpenLibraryProbe>());
+
         return builder;
     }
+
+    /// <summary>How long a status probe may take before the dependency counts as unreachable.</summary>
+    public static readonly TimeSpan ProbeTimeout = TimeSpan.FromSeconds(3);
 
     /// <summary>
     /// Gemini as the <see cref="IQueryExtractor"/> and <see cref="IExplanationWriter"/>. Registered even
@@ -56,6 +68,13 @@ public static class DependencyInjection
         services.Configure<GeminiOptions>(section);
         services.AddTransient<IQueryExtractor, GeminiQueryExtractor>();
         services.AddTransient<IExplanationWriter, GeminiExplanationWriter>();
+
+        services.AddHttpClient<GeminiProbe>(http =>
+        {
+            http.BaseAddress = new Uri(settings.BaseUrl);
+            http.Timeout = ProbeTimeout;
+        });
+        services.AddTransient<IDependencyProbe>(sp => sp.GetRequiredService<GeminiProbe>());
 
         var builder = services.AddHttpClient<GeminiClient>(http => http.BaseAddress = new Uri(settings.BaseUrl));
         builder.AddStandardResilienceHandler(resilience =>
