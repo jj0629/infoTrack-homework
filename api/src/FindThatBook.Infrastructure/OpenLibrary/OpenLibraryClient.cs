@@ -119,6 +119,9 @@ public sealed partial class OpenLibraryClient(
         }
     }
 
+    // Logs the path without its query string: the query string holds the user's search text.
+    private void LogUnavailable(string path, string reason) => LogUnavailableCore(path.Split('?')[0], reason);
+
     [LoggerMessage(Level = LogLevel.Error, Message = "Open Library request {Path} failed: {Reason}")]
-    private partial void LogUnavailable(string path, string reason);
+    private partial void LogUnavailableCore(string path, string reason);
 }
