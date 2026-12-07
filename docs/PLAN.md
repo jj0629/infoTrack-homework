@@ -191,6 +191,13 @@ Golden cases from the brief against **recorded real Open Library JSON**: `dicken
 - Glisse's agent skill used as reference during implementation; not vendored into the repo.
 - Justin's background is Angular: implementation will explain React idioms as they come up (hooks, effects, state) so every line can be defended.
 
+### Phase 5 decisions (foundation)
+- Template choices kept: **oxlint** (instead of ESLint) and **TypeScript 7**; `strict` turned on explicitly.
+- `src/api/`: `dto.ts` (API snake_case, read only by mappers) → `mappers.ts` → `models.ts` (camelCase). One `AppError` (validation / rateLimited / unavailable / timeout / network / unknown + trace id) with user-ready messages. Links only kept if https.
+- `ApiClient` provided through React Context (React's DI), so tests inject a fake.
+- Hooks: `useBookSearch` (derives idle/loading during render, stores only settled results; aborts the previous request), `useUrlState` (`useSyncExternalStore` over the URL; back/forward work), `useServiceStatus` (on load, every 60 s, on tab focus), `useAppInfo` (about + rules once).
+- Frontend sanitizer mirrors the server's exactly (whitespace → space, drop control/format chars, collapse).
+
 ### Carried in from earlier pieces
 - User-viewable **ranking rules** (modal), re-rank toggle with description + warning, `ai_assisted=false` banner, trace id on error messages.
 
