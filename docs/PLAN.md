@@ -235,6 +235,13 @@ Golden cases from the brief against **recorded real Open Library JSON**: `dicken
 - Structure: `src/api/` (client, snake_case API types, mappers to camelCase, error mapping), `src/features/search/`, `src/features/ranking/`, `src/components/`.
 - Tests: Vitest + RTL (api mapping, sanitizer, result card, ladder expand, search page states); Playwright with `page.route` mocks (happy path, empty, 503 + trace id, degraded banner, rerank param, deep link, tier badge → ladder step expanded, example chip, status pills down/up, usage + about modals). **Chromium + Firefox.**
 
+## Phase 7 decisions (Docker)
+- **API image**: multi-stage (SDK restore → publish API only; ASP.NET runtime), runs as the non-root `app` user, port 8080. Healthcheck without curl: `dotnet FindThatBook.Api.dll --healthcheck` calls its own `/health` (Setup/HealthCheckCommand.cs).
+- **Web image**: Node build stage (`npm ci`, type-check, bundle) → `nginx-unprivileged` (non-root). nginx serves the SPA (deep links fall back to index.html), proxies `/api` to `api:8080`, caches hashed assets for a year, and adds CSP / nosniff / referrer headers.
+- **Compose**: `web` waits for `api` to be healthy. **The API has no published port**, so it's only reachable through nginx — which is what makes `ReverseProxy__TrustForwardedHeaders=true` safe. Settings come from `.env` (`GEMINI_API_KEY`, `GEMINI_MODEL`, `OPENLIBRARY_CONTACT_EMAIL`, rate limit, `WEB_PORT`).
+- **Found by running the containers in real browsers**: `covers.openlibrary.org` often redirects to `archive.org` → CSP `img-src` now allows `archive.org`; cover `<img>`s no longer use `crossOrigin` (covers aren't glass backdrops, and the archive.org redirect sends no CORS headers, so it made covers fail).
+- Verified: full `docker compose up --build` from scratch, API healthy before web starts, search through nginx, API unreachable from the host, both containers non-root, no CSP violations in Chromium or Firefox, Glisse glass active under the CSP. (Claude's sandbox needed a throwaway, uncommitted CA-trust tweak to reach nuget/npm through its proxy; not needed on a normal machine.)
+
 ## 5. Execution order (coding phase)
 
 Each phase is one **plan → code → Justin reviews → Claude commits** cycle (a large phase may split into several commits). A minimal key setup (user-secrets) happens early, in Phase 3, for the live smoke test; Phase 9 is the full audit of everything outside the repo. Code is built and tested in Claude's cloud workspace before review (.NET 10 SDK, NuGet and npm are reachable there); Justin runs anything needing his Gemini key locally. Claude never sees the key.

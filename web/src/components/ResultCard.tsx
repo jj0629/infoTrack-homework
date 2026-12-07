@@ -29,7 +29,9 @@ export function ResultCard({ book, highlighted, tierLabel, onTierClick }: Result
     <Glass className="card" style={{ borderRadius: 24 }} data-top={highlighted ? '' : undefined}>
       <div className="cover">
         {book.coverUrl && !coverFailed ? (
-          <img src={book.coverUrl} alt="" loading="lazy" crossOrigin="anonymous" onError={() => setCoverFailed(true)} />
+          // No crossOrigin: covers aren't glass backdrops (Glisse never reads their pixels), and the
+          // archive.org redirect behind covers.openlibrary.org sends no CORS headers.
+          <img src={book.coverUrl} alt="" loading="lazy" onError={() => setCoverFailed(true)} />
         ) : (
           <CoverPlaceholder title={book.title} />
         )}

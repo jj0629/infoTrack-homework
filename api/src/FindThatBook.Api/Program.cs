@@ -7,6 +7,13 @@ using Microsoft.AspNetCore.HttpLogging;
 using Microsoft.Extensions.Options;
 using Scalar.AspNetCore;
 
+// Docker healthcheck mode: check this app's /health and exit, instead of starting the server.
+if (args.Contains(HealthCheckCommand.Flag))
+{
+    using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(3) };
+    return await HealthCheckCommand.RunAsync(http, HealthCheckCommand.LocalHealthUrl(), CancellationToken.None);
+}
+
 var builder = WebApplication.CreateBuilder(args);
 
 // JSON: snake_case property names and enum values everywhere, to match the brief's sample response.
@@ -61,7 +68,8 @@ if (app.Environment.IsDevelopment())
 app.MapHealthChecks("/health");
 app.MapBookEndpoints();
 
-app.Run();
+await app.RunAsync();
+return 0;
 
 // Lets the integration tests start the app in memory with WebApplicationFactory<Program>.
 public partial class Program;

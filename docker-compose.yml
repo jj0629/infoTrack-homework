@@ -1,0 +1,28 @@
+# Run the whole app:   cp .env.example .env   (add your Gemini key)   then   docker compose up --build
+# Then open http://localhost:8080 (or the WEB_PORT you set).
+
+name: find-that-book
+
+services:
+  api:
+    build: ./api
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      # Without a key the app still runs, using its non-AI fallbacks.
+      Gemini__ApiKey: ${GEMINI_API_KEY:-}
+      Gemini__Model: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      OpenLibrary__ContactEmail: ${OPENLIBRARY_CONTACT_EMAIL:-}
+      RateLimiting__PermitLimit: ${RATE_LIMIT_PERMIT_LIMIT:-60}
+      RateLimiting__WindowSeconds: ${RATE_LIMIT_WINDOW_SECONDS:-60}
+      # Safe only because the API has no published port: every request comes through nginx.
+      ReverseProxy__TrustForwardedHeaders: "true"
+    restart: unless-stopped
+
+  web:
+    build: ./web
+    ports:
+      - "${WEB_PORT:-8080}:8080"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
