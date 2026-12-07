@@ -60,7 +60,7 @@ export function UsageModal({ open, onClose, about }: InfoModalProps) {
 /** What the app is, how it works, what it's built with, and who built it. */
 export function AboutModal({ open, onClose, about }: InfoModalProps) {
   return (
-    <Modal open={open} onOpenChange={(next) => !next && onClose()} title="About Find That Book" footer={<Button variant="filled" onClick={onClose}>Close</Button>}>
+    <Modal open={open} onOpenChange={(next) => !next && onClose()} title="About Find That Book" footer={<Button variant="filled" onClick={onClose}>Done</Button>}>
       <div className="info">
         <p>Find That Book turns a messy description of a book into a short, ranked list of likely matches, each with a reason.</p>
         <ol className="howto">

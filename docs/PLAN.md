@@ -205,6 +205,12 @@ Golden cases from the brief against **recorded real Open Library JSON**: `dicken
 - **Proxy errors**: a 5xx without our ProblemDetails (Vite in dev, nginx in Docker, API down) is shown as "can't reach the server", not "something went wrong".
 - jsdom stand-ins for Glisse in unit tests (ResizeObserver, canvas, matchMedia, pointer capture, dialog); real rendering is covered by Playwright in 6b.
 
+### Phase 6b decisions (end-to-end tests)
+- Playwright, **Chromium + Firefox**, against the Vite dev server (started by Playwright). The API is mocked per test (`e2e/support/mockApi.ts`) with **real responses recorded from the running API** (`e2e/fixtures/`); covers are blocked so tests never touch the internet.
+- Specs: `search` (chips, typing, deep link, back button, validation, empty, re-rank, interpretation), `errors` (503 + retry, 504, 429 countdown, API unreachable, no-AI banner), `panels` (tier badge → ladder, expand + try example, usage, about), `responsive` (320 / 375 / 768 / 1280 px: no sideways scroll, nothing escapes its panel, modal fits).
+- Found by the tests: two buttons named "Close" in the About modal (Glisse's ✕ plus ours) → ours is now "Done".
+- Known no-AI limitation (for README): without Gemini, `dickens` ranks a biography titled "Dickens" first (exact title); with Gemini it's read as an author.
+
 ### Carried in from earlier pieces
 - User-viewable **ranking rules** (modal), re-rank toggle with description + warning, `ai_assisted=false` banner, trace id on error messages.
 

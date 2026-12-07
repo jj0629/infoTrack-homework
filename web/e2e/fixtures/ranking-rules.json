@@ -1,0 +1,50 @@
+{
+    "tiers": [
+        {
+            "tier": 1,
+            "key": "exact_title_primary_author",
+            "label": "Exact title + primary author",
+            "description": "The title matches exactly (ignoring case, punctuation, small words like \"the\" and \"of\", and subtitles), and the author you named is a primary author of the work, or you named no author.",
+            "example_query": "tolkien hobbit",
+            "example_outcome": "The Hobbit (1937), J.R.R. Tolkien"
+        },
+        {
+            "tier": 2,
+            "key": "exact_title_contributor",
+            "label": "Exact title + contributor",
+            "description": "The title matches exactly, but the person you named is only a contributor to the work, such as an illustrator, editor or adaptor.",
+            "example_query": "hobbit dixon",
+            "example_outcome": "The Hobbit graphic novel: Dixon is the adaptor, Tolkien the author"
+        },
+        {
+            "tier": 3,
+            "key": "near_title",
+            "label": "Near title + author",
+            "description": "Every meaningful word of your title appears in the book's title (one-letter typos allowed), and the author matches or you named none.",
+            "example_query": "huckleberry twain",
+            "example_outcome": "Adventures of Huckleberry Finn, Mark Twain"
+        },
+        {
+            "tier": 4,
+            "key": "author_only",
+            "label": "Author only",
+            "description": "You named an author but no title, so these are that author's most widely published works.",
+            "example_query": "dickens",
+            "example_outcome": "Charles Dickens's most widely published works"
+        },
+        {
+            "tier": 5,
+            "key": "weak",
+            "label": "Weak match",
+            "description": "Found by keyword search only, or the title matches but the author you named didn't write it.",
+            "example_query": "hobbit dickens",
+            "example_outcome": "The Hobbit, flagged because Dickens didn't write it"
+        }
+    ],
+    "within_tier_order": [
+        "Literal matches before inferred ones",
+        "A matching publication year",
+        "Collections, adaptations and study guides last",
+        "Most editions (most widely published) first"
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "name": "Find That Book",
+    "version": "1.0.0",
+    "author": "Justin Neft",
+    "repository_url": "https://github.com/jj0629/infoTrack-homework",
+    "ai": {
+        "provider": "Gemini",
+        "model": "gemini-3.5-flash-lite",
+        "configured": false
+    },
+    "limits": {
+        "max_query_length": 200,
+        "max_results": 5,
+        "search_budget_seconds": 10,
+        "rate_limit": {
+            "enabled": true,
+            "permit_limit": 60,
+            "window_seconds": 60
+        }
+    }
+}

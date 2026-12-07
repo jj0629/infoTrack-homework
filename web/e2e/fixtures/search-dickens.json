@@ -1,0 +1,119 @@
+{
+    "query": "dickens",
+    "ai_assisted": false,
+    "reranked": false,
+    "best_match": true,
+    "interpretation": [
+        {
+            "title": null,
+            "author": null,
+            "year": null,
+            "keywords": [],
+            "free_terms": [
+                "dickens"
+            ],
+            "source": "literal"
+        }
+    ],
+    "results": [
+        {
+            "title": "Dickens",
+            "author": "Peter Ackroyd",
+            "first_publish_year": 1990,
+            "explanation": "Exact title match; Peter Ackroyd is the primary author.",
+            "subtitle": null,
+            "match_tier": "exact_title_primary_author",
+            "tier": 1,
+            "primary_authors": [
+                {
+                    "name": "Peter Ackroyd",
+                    "key": "OL21220A"
+                }
+            ],
+            "contributors": [],
+            "work_key": "OL47997W",
+            "open_library_url": "https://openlibrary.org/works/OL47997W",
+            "cover_url": "https://covers.openlibrary.org/b/id/489917-M.jpg"
+        },
+        {
+            "title": "The life of Charles Dickens",
+            "author": "John Forster",
+            "first_publish_year": 1872,
+            "explanation": "Title contains \"dickens\"; John Forster is the primary author.",
+            "subtitle": null,
+            "match_tier": "near_title",
+            "tier": 3,
+            "primary_authors": [
+                {
+                    "name": "John Forster",
+                    "key": "OL16980A"
+                }
+            ],
+            "contributors": [],
+            "work_key": "OL75129W",
+            "open_library_url": "https://openlibrary.org/works/OL75129W",
+            "cover_url": "https://covers.openlibrary.org/b/id/5898238-M.jpg"
+        },
+        {
+            "title": "Charles Dickens",
+            "author": "Gilbert Keith Chesterton, Frederic George Kitton",
+            "first_publish_year": 1903,
+            "explanation": "Title contains \"dickens\"; Gilbert Keith Chesterton and Frederic George Kitton are the primary authors.",
+            "subtitle": "The Last of the Great Men",
+            "match_tier": "near_title",
+            "tier": 3,
+            "primary_authors": [
+                {
+                    "name": "Gilbert Keith Chesterton",
+                    "key": "OL18524A"
+                },
+                {
+                    "name": "Frederic George Kitton",
+                    "key": "OL1579629A"
+                }
+            ],
+            "contributors": [],
+            "work_key": "OL76458W",
+            "open_library_url": "https://openlibrary.org/works/OL76458W",
+            "cover_url": "https://covers.openlibrary.org/b/id/5164254-M.jpg"
+        },
+        {
+            "title": "A Christmas Carol",
+            "author": "Charles Dickens",
+            "first_publish_year": 1843,
+            "explanation": "One of Charles Dickens's most widely published works (3,196 editions).",
+            "subtitle": null,
+            "match_tier": "author_only",
+            "tier": 4,
+            "primary_authors": [
+                {
+                    "name": "Charles Dickens",
+                    "key": "OL24638A"
+                }
+            ],
+            "contributors": [],
+            "work_key": "OL32466W",
+            "open_library_url": "https://openlibrary.org/works/OL32466W",
+            "cover_url": "https://covers.openlibrary.org/b/id/12875748-M.jpg"
+        },
+        {
+            "title": "Oliver Twist",
+            "author": "Charles Dickens",
+            "first_publish_year": 1822,
+            "explanation": "One of Charles Dickens's most widely published works (2,211 editions).",
+            "subtitle": null,
+            "match_tier": "author_only",
+            "tier": 4,
+            "primary_authors": [
+                {
+                    "name": "Charles Dickens",
+                    "key": "OL24638A"
+                }
+            ],
+            "contributors": [],
+            "work_key": "OL8193478W",
+            "open_library_url": "https://openlibrary.org/works/OL8193478W",
+            "cover_url": "https://covers.openlibrary.org/b/id/13300802-M.jpg"
+        }
+    ]
+}

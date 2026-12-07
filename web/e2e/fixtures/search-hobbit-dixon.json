@@ -1,0 +1,146 @@
+{
+    "query": "hobbit dixon",
+    "ai_assisted": false,
+    "reranked": false,
+    "best_match": true,
+    "interpretation": [
+        {
+            "title": null,
+            "author": null,
+            "year": null,
+            "keywords": [],
+            "free_terms": [
+                "hobbit",
+                "dixon"
+            ],
+            "source": "literal"
+        }
+    ],
+    "results": [
+        {
+            "title": "The Hobbit",
+            "author": "J.R.R. Tolkien",
+            "first_publish_year": 1990,
+            "explanation": "Exact title match; Charles Dixon is listed as an adaptor, not the author; J.R.R. Tolkien is the primary author; Sean Deming listed as adaptor; David Wenzel listed as illustrator.",
+            "subtitle": null,
+            "match_tier": "exact_title_contributor",
+            "tier": 2,
+            "primary_authors": [
+                {
+                    "name": "J.R.R. Tolkien",
+                    "key": "OL26320A"
+                }
+            ],
+            "contributors": [
+                {
+                    "name": "Charles Dixon",
+                    "role": "adaptor"
+                },
+                {
+                    "name": "Sean Deming",
+                    "role": "adaptor"
+                },
+                {
+                    "name": "David Wenzel",
+                    "role": "illustrator"
+                }
+            ],
+            "work_key": "OL219602W",
+            "open_library_url": "https://openlibrary.org/works/OL219602W",
+            "cover_url": "https://covers.openlibrary.org/b/id/8406766-M.jpg"
+        },
+        {
+            "title": "Bilbo le Hobbit, tome 1",
+            "author": "Charles Dixon",
+            "first_publish_year": 2001,
+            "explanation": "Title contains \"hobbit\"; Charles Dixon is the primary author.",
+            "subtitle": null,
+            "match_tier": "near_title",
+            "tier": 3,
+            "primary_authors": [
+                {
+                    "name": "Charles Dixon",
+                    "key": "OL2453782A"
+                }
+            ],
+            "contributors": [],
+            "work_key": "OL14925974W",
+            "open_library_url": "https://openlibrary.org/works/OL14925974W",
+            "cover_url": "https://covers.openlibrary.org/b/id/3153150-M.jpg"
+        },
+        {
+            "title": "Bilbo le Hobbit, tome 2",
+            "author": "Charles Dixon",
+            "first_publish_year": 2001,
+            "explanation": "Title contains \"hobbit\"; Charles Dixon is the primary author.",
+            "subtitle": null,
+            "match_tier": "near_title",
+            "tier": 3,
+            "primary_authors": [
+                {
+                    "name": "Charles Dixon",
+                    "key": "OL2453782A"
+                }
+            ],
+            "contributors": [],
+            "work_key": "OL14925975W",
+            "open_library_url": "https://openlibrary.org/works/OL14925975W",
+            "cover_url": "https://covers.openlibrary.org/b/id/3153151-M.jpg"
+        },
+        {
+            "title": "EL HOBBIT ED. DE LUJO",
+            "author": "Chuck Dixon, David Wenzel",
+            "first_publish_year": 2012,
+            "explanation": "Title contains \"hobbit\"; Chuck Dixon is a primary author; J.R.R. Tolkien listed as adaptor.",
+            "subtitle": null,
+            "match_tier": "near_title",
+            "tier": 3,
+            "primary_authors": [
+                {
+                    "name": "Chuck Dixon",
+                    "key": "OL48516A"
+                },
+                {
+                    "name": "David Wenzel",
+                    "key": "OL459696A"
+                }
+            ],
+            "contributors": [
+                {
+                    "name": "J.R.R. Tolkien",
+                    "role": "adaptor"
+                }
+            ],
+            "work_key": "OL34930168W",
+            "open_library_url": "https://openlibrary.org/works/OL34930168W",
+            "cover_url": "https://covers.openlibrary.org/b/id/13749189-M.jpg"
+        },
+        {
+            "title": "Hobbit Graphic Novel",
+            "author": "J.R.R. Tolkien, Charles Dixon, David Wenzel",
+            "first_publish_year": 2025,
+            "explanation": "Title contains \"hobbit\"; Charles Dixon is a primary author.",
+            "subtitle": null,
+            "match_tier": "near_title",
+            "tier": 3,
+            "primary_authors": [
+                {
+                    "name": "J.R.R. Tolkien",
+                    "key": "OL26320A"
+                },
+                {
+                    "name": "Charles Dixon",
+                    "key": "OL2453782A"
+                },
+                {
+                    "name": "David Wenzel",
+                    "key": "OL7647416A"
+                }
+            ],
+            "contributors": [],
+            "work_key": "OL44552594W",
+            "open_library_url": "https://openlibrary.org/works/OL44552594W",
+            "cover_url": null
+        }
+    ]
+}

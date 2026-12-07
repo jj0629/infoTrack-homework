@@ -1,0 +1,43 @@
+{
+    "query": "tolkien hobbit illustrated deluxe 1937",
+    "ai_assisted": false,
+    "reranked": false,
+    "best_match": true,
+    "interpretation": [
+        {
+            "title": null,
+            "author": null,
+            "year": 1937,
+            "keywords": [
+                "illustrated",
+                "deluxe"
+            ],
+            "free_terms": [
+                "tolkien",
+                "hobbit"
+            ],
+            "source": "literal"
+        }
+    ],
+    "results": [
+        {
+            "title": "The Hobbit",
+            "author": "J.R.R. Tolkien",
+            "first_publish_year": 1937,
+            "explanation": "Exact title match; J.R.R. Tolkien is the primary author; first published in 1937, matching your year.",
+            "subtitle": null,
+            "match_tier": "exact_title_primary_author",
+            "tier": 1,
+            "primary_authors": [
+                {
+                    "name": "J.R.R. Tolkien",
+                    "key": "OL26320A"
+                }
+            ],
+            "contributors": [],
+            "work_key": "OL27482W",
+            "open_library_url": "https://openlibrary.org/works/OL27482W",
+            "cover_url": "https://covers.openlibrary.org/b/id/14627509-M.jpg"
+        }
+    ]
+}
