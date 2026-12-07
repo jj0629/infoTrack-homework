@@ -32,6 +32,10 @@ export async function errorFromResponse(response: Response): Promise<AppError> {
   const problem = await readProblem(response)
   const traceId = problem.trace_id
 
+  // Our API answers every error with ProblemDetails (with a trace id). A 5xx without one came from a
+  // proxy in front of it (Vite in development, nginx in Docker) that couldn't reach the API.
+  if (response.status >= 500 && !traceId && !problem.title) return networkError()
+
   switch (response.status) {
     case 400:
       return new AppError(

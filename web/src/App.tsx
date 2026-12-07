@@ -1,43 +1,66 @@
+import { useMemo, useState } from 'react'
+import { Backdrop } from './components/Backdrop'
+import { AboutModal, UsageModal } from './components/InfoModals'
+import { RankingRulesModal } from './components/RankingRulesModal'
+import { ResultsSection } from './components/ResultsSection'
+import { SearchHero } from './components/SearchHero'
+import { TopBar } from './components/TopBar'
+import { useAppInfo } from './hooks/useAppInfo'
 import { useBookSearch } from './hooks/useBookSearch'
 import { useServiceStatus } from './hooks/useServiceStatus'
 import { useUrlState } from './hooks/useUrlState'
 
+type OpenModal = { kind: 'rules'; tier: number | null } | { kind: 'usage' } | { kind: 'about' } | null
+
 /**
- * Phase 5 placeholder: proves the plumbing end to end (URL state → search → API, and the status
- * poll) with plain markup. Phase 6 replaces this with the real Glisse UI.
+ * The whole page. State lives in three places: the search in the URL (useUrlState), its results
+ * (useBookSearch), and which modal is open (here). Components below only receive props.
  */
 export default function App() {
   const [{ query, rerank }, setSearch] = useUrlState()
   const search = useBookSearch(query, rerank)
   const status = useServiceStatus()
+  const { about, rules, failed: infoFailed } = useAppInfo()
+  const [modal, setModal] = useState<OpenModal>(null)
+
+  // Tier labels come from the API (one source of truth with the server).
+  const tierLabels = useMemo(() => new Map(rules?.tiers.map((t) => [t.tier, t.label])), [rules])
+  const close = () => setModal(null)
 
   return (
-    <main style={{ maxWidth: 720, margin: '40px auto', fontFamily: 'system-ui' }}>
-      <h1>Find That Book</h1>
-      <p>
-        API {status?.api ?? '…'} · Gemini {status?.gemini ?? '…'} · Open Library {status?.openLibrary ?? '…'}
-      </p>
-      <form
-        onSubmit={(e) => {
-          e.preventDefault()
-          const value = new FormData(e.currentTarget).get('q')
-          setSearch({ query: typeof value === 'string' ? value.trim() : '', rerank })
+    <>
+      <Backdrop />
+      <main className="page">
+        <TopBar status={status} onUsage={() => setModal({ kind: 'usage' })} onAbout={() => setModal({ kind: 'about' })} />
+        <SearchHero
+          key={query} // a new form whenever the URL's query changes (see SearchHero)
+          query={query}
+          rerank={rerank}
+          loading={search.status === 'loading'}
+          onSearch={(q, r) => setSearch({ query: q, rerank: r })}
+        />
+        <ResultsSection
+          search={search}
+          gemini={status?.gemini}
+          tierLabels={tierLabels}
+          onTierClick={(tier) => setModal({ kind: 'rules', tier })}
+          onShowRules={() => setModal({ kind: 'rules', tier: null })}
+        />
+      </main>
+
+      <RankingRulesModal
+        open={modal?.kind === 'rules'}
+        onClose={close}
+        rules={rules}
+        rulesFailed={infoFailed}
+        currentTier={modal?.kind === 'rules' ? modal.tier : null}
+        onTryExample={(example) => {
+          close()
+          setSearch({ query: example, rerank })
         }}
-      >
-        <input name="q" defaultValue={query} aria-label="Search for a book" />
-        <button type="submit">Search</button>
-      </form>
-      {search.status === 'loading' && <p>Searching…</p>}
-      {search.status === 'error' && <p role="alert">{search.error.message}</p>}
-      {search.status === 'success' && (
-        <ol>
-          {search.result.books.map((b) => (
-            <li key={b.workKey}>
-              <strong>{b.title}</strong> ({b.firstPublishYear ?? 'year unknown'}), {b.author}. {b.explanation}
-            </li>
-          ))}
-        </ol>
-      )}
-    </main>
+      />
+      <UsageModal open={modal?.kind === 'usage'} onClose={close} about={about} />
+      <AboutModal open={modal?.kind === 'about'} onClose={close} about={about} />
+    </>
   )
 }

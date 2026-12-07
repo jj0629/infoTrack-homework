@@ -198,6 +198,13 @@ Golden cases from the brief against **recorded real Open Library JSON**: `dicken
 - Hooks: `useBookSearch` (derives idle/loading during render, stores only settled results; aborts the previous request), `useUrlState` (`useSyncExternalStore` over the URL; back/forward work), `useServiceStatus` (on load, every 60 s, on tab focus), `useAppInfo` (about + rules once).
 - Frontend sanitizer mirrors the server's exactly (whitespace → space, drop control/format chars, collapse).
 
+### Phase 6a decisions (UI)
+- Components: `Backdrop`, `TopBar` (status pills incl. a neutral "Checking…"), `SearchHero` (draft state; remounted via `key={query}` when the URL changes), `ResultsSection` (idle / loading / error / empty / results), `ResultCard`, `InterpretationBar`, `RankingRulesModal` (ladder from `/api/ranking-rules`, opens at the clicked tier, examples are clickable searches), `UsageModal` / `AboutModal` (values from `/api/about`).
+- Tier labels on result cards come from `/api/ranking-rules` (no duplicated strings).
+- Rate-limit errors count down `Retry-After` before re-enabling "Try again".
+- **Proxy errors**: a 5xx without our ProblemDetails (Vite in dev, nginx in Docker, API down) is shown as "can't reach the server", not "something went wrong".
+- jsdom stand-ins for Glisse in unit tests (ResizeObserver, canvas, matchMedia, pointer capture, dialog); real rendering is covered by Playwright in 6b.
+
 ### Carried in from earlier pieces
 - User-viewable **ranking rules** (modal), re-rank toggle with description + warning, `ai_assisted=false` banner, trace id on error messages.
 

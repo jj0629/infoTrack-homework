@@ -44,10 +44,18 @@ describe('errors become AppError with a message to show', () => {
     expect(error).toMatchObject({ kind, message, traceId: 'abc123' })
   })
 
-  it('a non-JSON error page still becomes an AppError', async () => {
-    const { client } = clientReturning(new Response('<html>Bad Gateway</html>', { status: 502 }))
+  it('a proxy error page (API not reachable behind Vite or nginx) is a network error', async () => {
+    const { client } = clientReturning(new Response('<html>502 Bad Gateway</html>', { status: 502 }))
 
-    await expect(client.search('x', false)).rejects.toMatchObject({ kind: 'unknown', traceId: undefined })
+    await expect(client.search('x', false)).rejects.toMatchObject({ kind: 'network' })
+  })
+
+  it('an empty 500 from a proxy is a network error too, but our own 500 is not', async () => {
+    const proxy = clientReturning(new Response('', { status: 500 }))
+    const ours = clientReturning(jsonResponse({ status: 500, title: 'An error occurred', trace_id: 't1' }, 500))
+
+    await expect(proxy.client.search('x', false)).rejects.toMatchObject({ kind: 'network' })
+    await expect(ours.client.search('x', false)).rejects.toMatchObject({ kind: 'unknown', traceId: 't1' })
   })
 
   it('an unreachable API is a network error', async () => {
