@@ -1,5 +1,7 @@
 # Find That Book — Implementation Plan
 
+> Original working plan, kept as written during development. The current design is in [DESIGN.md](DESIGN.md).
+
 Living plan recorded from planning sessions. Each piece follows the cadence:
 **plan → code → review (Justin) → commit (Claude, with Co-Authored-By trailer)**, all on `main`.
 
@@ -234,13 +236,6 @@ Golden cases from the brief against **recorded real Open Library JSON**: `dicken
 - **File upload + paste box (agreed, part of batch stretch)**: client-side parsing (`file.text()`), `.txt` one query per line, `.json` `["…"]` or `{"queries":[…]}`; ≤ 64 KB, ≤ 10 queries, each sanitized like the search box; preview list with per-line errors; "Search all" → `POST /api/books/search/batch`; results grouped per query.
 - Structure: `src/api/` (client, snake_case API types, mappers to camelCase, error mapping), `src/features/search/`, `src/features/ranking/`, `src/components/`.
 - Tests: Vitest + RTL (api mapping, sanitizer, result card, ladder expand, search page states); Playwright with `page.route` mocks (happy path, empty, 503 + trace id, degraded banner, rerank param, deep link, tier badge → ladder step expanded, example chip, status pills down/up, usage + about modals). **Chromium + Firefox.**
-
-## Phase 7 decisions (Docker)
-- **API image**: multi-stage (SDK restore → publish API only; ASP.NET runtime), runs as the non-root `app` user, port 8080. Healthcheck without curl: `dotnet FindThatBook.Api.dll --healthcheck` calls its own `/health` (Setup/HealthCheckCommand.cs).
-- **Web image**: Node build stage (`npm ci`, type-check, bundle) → `nginx-unprivileged` (non-root). nginx serves the SPA (deep links fall back to index.html), proxies `/api` to `api:8080`, caches hashed assets for a year, and adds CSP / nosniff / referrer headers.
-- **Compose**: `web` waits for `api` to be healthy. **The API has no published port**, so it's only reachable through nginx — which is what makes `ReverseProxy__TrustForwardedHeaders=true` safe. Settings come from `.env` (`GEMINI_API_KEY`, `GEMINI_MODEL`, `OPENLIBRARY_CONTACT_EMAIL`, rate limit, `WEB_PORT`).
-- **Found by running the containers in real browsers**: `covers.openlibrary.org` often redirects to `archive.org` → CSP `img-src` now allows `archive.org`; cover `<img>`s no longer use `crossOrigin` (covers aren't glass backdrops, and the archive.org redirect sends no CORS headers, so it made covers fail).
-- Verified: full `docker compose up --build` from scratch, API healthy before web starts, search through nginx, API unreachable from the host, both containers non-root, no CSP violations in Chromium or Firefox, Glisse glass active under the CSP. (Claude's sandbox needed a throwaway, uncommitted CA-trust tweak to reach nuget/npm through its proxy; not needed on a normal machine.)
 
 ## 5. Execution order (coding phase)
 
